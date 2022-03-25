@@ -26,3 +26,5 @@ Une fois ces commandes faite vous avez accès à :
 
 ### Dans le dossier `nao_website`:
 - Tapper la commande `yarn start` pour lancer le front
+
+Une fois cette commande faite le site web se lance dans votre navigateur à l'adresse [Site web](http://localhost:3000/)
