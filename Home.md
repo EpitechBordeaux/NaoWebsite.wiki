@@ -14,3 +14,15 @@ Ce site à pour but de pouvoir :
 * Front en `Reactjs`
 * Back en `nodejs`
 * Database en `Mysql`
+
+## Lancer le projet
+### Dans le dossier `nao_backend`: 
+- Lancer les dockers avec la commande `docker compose up` (qui lance les dockers pour phpmyadmin & la base de donnée mysql)
+- Tapper la commande `yarn start` pour lancer le back
+
+Une fois ces commandes faite vous avez accès à : 
+- `phpmyadmin` à cette url : [Phpmyadmin](http://localhost:8080/index.php?route=/database/structure&server=1&db=test-nao)
+- `Swagger` (la documentation du back) à cette url : [Swagger](http://localhost:5001/api-docs/#/)
+
+### Dans le dossier `nao_website`:
+- Tapper la commande `yarn start` pour lancer le front
