@@ -16,8 +16,10 @@ Ce site à pour but de pouvoir :
 * Database en `Mysql`
 
 ## Lancer le projet
-### Dans le dossier `nao_backend`: 
+### A la racine du projet dans `NaoWebsite/`: 
 - Lancer les dockers avec la commande `docker compose up` (qui lance les dockers pour phpmyadmin & la base de donnée mysql)
+
+### Dans le dossier `nao_backend`: 
 - Tapper la commande `yarn start` pour lancer le back
 
 Une fois ces commandes faite vous avez accès à : 
